@@ -8,5 +8,8 @@
     "type": "git",
     "url": "git+https://github.com/Tectract/ethereum-demo-tools.git"
   },
-  "author": "Ryan Molecke"
+  "author": "Ryan Molecke",
+  "scripts": {
+    "preinstall": "node preinstall.js"
+  }
 }
